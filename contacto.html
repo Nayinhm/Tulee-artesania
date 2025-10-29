@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <section class="contenido">
+    <div class="nav">
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="nuestrosProductos.html">Nuestros Productos</a></li>
+          <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="contacto-container">
+      <h1>Contáctanos</h1>
+      <p>Si tienes alguna duda, comentario o quieres hacer una compra de nuestros productos, escríbenos.</p>
+
+      <form class="formulario-contacto" action="#" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required placeholder="Tu email">
+        
+        <label for="celular">Número de celular</label>
+        <input type="tel" id="celular" name="celular" required pattern="^\+?[0-9\s]{7,15}$" placeholder="+573001234567">
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Describe en detalle tu requerimiento"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contact-info">
+      <p>info@mysite.com</p>
+      <p>123-456-7890</p>
+    </div>
+  </footer>
+
+</body>
+</html>
